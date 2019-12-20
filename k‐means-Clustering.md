@@ -7,5 +7,8 @@ Each cluster is defined by its centroid in n-dimensional space. Pixels are group
 Anil K. Jain and Richard C. Dubes, Algorithms for Clustering Data, Prentice Hall, 1988. (PDF version available).
 
 The main plugin k-means Clustering takes an input image and segments it based on clusters discovered in that image. Utility plugin k-means Clustering Reapply can use centers cluster computed for one image and use them to segment another image of the same type (image size can be different).
-[[images/segmentation/kdf_black.png]]
+
+| Original  | Clusters encoded by gray level | Clusters encoded by centroid color |
+| :---: | :---: | :---: |
+|  [[images/segmentation/kdf_black.png]] | [[images/segmentation/kdf_black_4_clusters.png]] | [[images/segmentation/kdf_black_4_cluster_centroids.png]] |
 
