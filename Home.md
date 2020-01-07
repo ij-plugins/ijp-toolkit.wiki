@@ -5,5 +5,5 @@
 * **Color** - color space conversion, color edge detection (color and multi-band images). Additional color related plugins are project [ijp-color](https://github.com/ij-plugins/ijp-color)
 * **Filters** - fast median filters and various anisotropic diffusion filters
 * **Graphics** - Texture Synthesis - A plugin to perform texture synthesis using the [image quilting algorithm](http://www.cs.berkeley.edu/%7Eefros/research/quilting.html) of Efros and Freeman
-* **Segmentation** - image segmentation through clustering, thresholding, and region growing
+* **[Segmentation](Segmentation)** - image segmentation through clustering, thresholding, and region growing
 
