@@ -6,4 +6,4 @@ Seeded region growing algorithm is based on article by Rolf Adams and Leanne Bis
 [Seeded Region Growing Segmentation](images/segmentation/Howto-Seeded-Region-Growing-Segmentation.pdf) by Prof. Dr. [Karl-Heinz Kunzelmann](http://www.kunzelmann.de/).
 
 ### API
-Seeded Region Growing (SRG) in [API Documentation]([![Scaladoc](http://javadoc-badge.appspot.com/net.sf.ij-plugins/ijp-toolkit_2.13.svg?label=scaladoc)](http://javadoc-badge.appspot.com/net.sf.ij-plugins/ijp-toolkit_2.13)).
+Seeded Region Growing (SRG) in API Documentation [![Scaladoc](http://javadoc-badge.appspot.com/net.sf.ij-plugins/ijp-toolkit_2.13.svg?label=scaladoc)](http://javadoc-badge.appspot.com/net.sf.ij-plugins/ijp-toolkit_2.13).
