@@ -1,6 +1,3 @@
-Maximum Entropy Threshold
--------------------------
-
 ### Maximum Entropy Threshold
 
 Automatic thresholding technique based on the maximum entropy of the histogram. For more information see:

@@ -1,6 +1,3 @@
-3D I/O
------
-
 Plugins for reading and writing in 3D formats:
 
 * __MetaImage Reader__ - reads from MetaImage format used by [ITK].
