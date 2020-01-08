@@ -1,4 +1,5 @@
-## Maximum Entropy Threshold
+Maximum Entropy Threshold
+-------------------------
 
 ### Maximum Entropy Threshold
 

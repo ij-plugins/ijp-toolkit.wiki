@@ -1,4 +1,5 @@
-## Segmentation
+Segmentation
+------------
 
 Plugins for segmentation of images. Plugin install in ImageJ under: Plugins/Segmentation. Brief online help installs under: Help/About Plugins.
 
