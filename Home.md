@@ -14,6 +14,7 @@ IJ-Plugins Toolkit
 [3D IO]: 3D-IO
 [3D Toolkit]: 3D-Toolkit
 [Color and Multiband Processing]: Color-and-Multiband-Processing
+[Filters]: Filters
 [Segmentation]: Segmentation
 
 [image quilting algorithm]: http://www.cs.berkeley.edu/%7Eefros/research/quilting.html
