@@ -4,7 +4,7 @@ IJ-Plugins Toolkit
 **ijp-toolkit** provides [ImageJ] plugins. Plugins are grouped into:
 
 * **[3D IO]** - import and export of data in 3D formats
-* **3D Toolkit** - operations on stacks interpreted as 3D images, including morphological operations
+* **[3D Toolkit]** - operations on stacks interpreted as 3D images, including morphological operations
 * **Color** - color space conversion, color edge detection (color and multi-band images). Additional color related plugins are project [ijp-color]
 * **Filters** - fast median filters and various anisotropic diffusion filters
 * **Graphics** - Texture Synthesis - A plugin to perform texture synthesis using the [image quilting algorithm] of Efros and Freeman
@@ -12,6 +12,7 @@ IJ-Plugins Toolkit
 
 [ImageJ]: https://imagej.nih.gov/ij/
 [3D IO]: 3D-IO
+[3D Toolkit]: 3D-Toolkit
 [Segmentation]: Segmentation
 
 [image quilting algorithm]: http://www.cs.berkeley.edu/%7Eefros/research/quilting.html
