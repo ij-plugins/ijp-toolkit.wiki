@@ -4,5 +4,9 @@
 * **Directional Coherence**
 * **Speckle Reducing Anisotropic Diffusion** - Speckle Reducing Anisotropic Diffusion (SRAD) filter based on paper:
 Y. Yu and T. Acton, "Speckle Reducing Anisotropic Diffusion", _IEEE Transactions on Image Processing_, Vol.11, No.11, 2002.
+  - _Diffusion coefficient threshold_ - When diffusion coefficient is lower than threshold it is set to 0.
+  - _Initial coefficient of variation_ - Speckle coefficient of variation in the observer image, for correlated data it should be set to less than 1
+  - _Coefficient of variation decay rate_ - Spackle coefficient of variation decay rate: `q0(t) = q0*exp(-ro*t)`, `ro < 1`
+
 
 Plugins install under `Plugins > Filters` menu.
